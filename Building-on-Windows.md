@@ -1,0 +1,112 @@
+### On Windows
+
+The compilation procedure is similar to Linux, but you have to first
+install the [MSYS2](https://msys2.github.io) minimal unix environment.
+
+IMPORTANT: if you have a [cygwin](https://cygwin.com/install.html)
+unix environment, please delete it before installing MSYS2. You will
+find cygwin as `C:/cygwin` or something like that. We have found
+that cygwin interferes with MSYS2.
+
+Once you have MSYS2, open it's console; it has an "M" logo with a
+bit of purple. 
+
+Do not confuse it with the Microsoft console. 
+
+You can find MSYS2 in `C:/mingw64`.
+
+In the MSYS2 console, first update the database :
+
+```
+pacman -Syu
+```
+
+Next, close the MSYS2 console, and open it again, then type
+
+```
+pacman -Su
+```
+
+If you are on an `x86_64` machine (this is most likely) then install:
+
+```
+pacman -S mingw-w64-x86_64-toolchain
+```
+
+Else if you are on an `ì686` machine then install:
+
+```
+pacman -S mingw-w64-i686-toolchain
+```
+
+Now install this stuff:
+
+```
+pacman -S base-devel
+pacman -S perl
+pacman -S git
+pacman -S make
+pacman -S mingw-w64-x86_64-cmake
+```
+
+Note that the `make` installed above is the MSYS2 `make` and
+not the GNU `make`.
+
+*Optional*
+Compile and install the `openblas` library which includes `lapack`:
+
+```
+git clone "https://github.com/Alexpux/MSYS2-packages"
+cd MSYS2-packages/mingw-w64-openblas
+makepkg -sLf
+pacman -U mingw-w64-openblas-*.pkg.tar.xz
+```
+
+The above will take a long time.
+
+Finally, update the `PATH` variable by editing the `.bashrc` file
+e.g. using the `vim` editor.
+
+Add the following line to the end of `.bashrc` :
+
+```
+export PATH=$PATH:/mingw64/bin
+```
+
+And source the file:
+
+```
+source ./.bashrc
+```
+
+Now clone the repository:
+
+```
+   git clone https://github.com/dylan-jayatilaka/tonto.git
+```
+
+To compile Tonto, first go into the `tonto` directory downloaded with
+`git` :
+
+```
+    cd tonto
+```
+
+Then make a `build` directory and go into that :
+
+```
+    mkdir build && cd build
+```
+
+Of course you can change `build` to be e.g. `gfortran` after the
+name of the compiler you use. Executables from different compilers
+or with different compilation options can be produced in build 
+directories with different names. That's convenient.
+
+On Windows use the MSYS2 Makefiles generator, and because numdiff is not
+available on windows we must use the slower perl script:
+
+```
+    cmake .. -G"MSYS Makefiles" -DCMP_SCRIPT=../scripts/compare_output.pl
+    make -j
+```
