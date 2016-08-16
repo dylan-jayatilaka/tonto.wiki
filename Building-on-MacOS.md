@@ -12,6 +12,7 @@ Currently `gfortran` is included in the homebrew `gcc` install.
 Note that we do not need to install `lapack` or `blas` on OS X as they
 are provided by default in `Accelerate.framework`.
 
+# Building
 From here just follow the usual build instructions.
 ```
 git clone https://github.com/dylan-jayatilaka/tonto
@@ -20,6 +21,7 @@ mkdir build && cd build
 cmake ..
 make -j
 ```
+# Testing
 And you can run the tests with:
 ```
 ctest -j
