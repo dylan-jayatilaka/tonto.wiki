@@ -36,6 +36,8 @@ The result will be windows binaries, (32- or 64-bit depending on whether you use
 # OS X
 Building a static binary on OS X is *technically* not possible, but we can still get something redistributable.
 
+My advice is simply don’t do this unless you really have to. It’s an annoying solution to avoid bundling dynamic
+libraries.
 Basically the goal is to get as much of it to be static as we can. 
 
 This would be a lot easier if gfortran had a `-static-libquadmath` flag, but sadly that’s not the case at this
@@ -61,6 +63,18 @@ After this we manually link the binary:
 ```
 gfortran -o tonto-static run_molecule.F90 libtonto.a $GCC_LIBS/libquadmath.a -static-libgcc -static-libgfortran -framework Accelarate
 ```
+
+You can check what is still dynamically linked as follows:
+```
+otool -L tonto-static
+```
+This should print something like the following:
+```
+/path/to/tonto:
+	/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1226.10.1)
+```
+Since both of these are available on OS X by default, it should work (though might miss some older systems).
 
 Don’t forget to return the `libquadmath` dynamic libraries back to where they belong:
 ```
