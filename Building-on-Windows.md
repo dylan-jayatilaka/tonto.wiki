@@ -1,3 +1,23 @@
+### Cross Compilation
+
+To obtain fully functional executables, which can even be copied between machines, the following cross compilation procedure was established:
+
+On a Linux(ubuntu) machine, follow the instructions to obtain a copy from github and install all necessary go inside that folder. Additionally install the mingw_w64 package using:
+
+`sudo apt install mingw_w64`
+
+After that create a build directory and go there:
+
+`mkdir build && cd build`
+
+Use cmake to create the makefiles (replace w64 with w32 if you want to compile 32 bit system executables) and compile the executable:
+
+`cmake -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw_w64.cmake -DCMAKE_BUILD_TYPE=RELEASE-STATIC .. && make -j`
+
+You should obtain tonto.exe, hart.exe and xtal.exe for use on the corresponding windows system.
+
+### _**WARNING THE BELOW INFORMATION DOES NOT WORK BUT IS KEPT FOR REFERENCE PURPOSES**_
+
 ### On Windows
 
 The compilation procedure is similar to Linux, but you have to first
