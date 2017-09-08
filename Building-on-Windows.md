@@ -17,7 +17,7 @@ Use cmake to create the makefiles (replace w64 with w32 if you want to compile 3
 You should obtain tonto.exe, hart.exe and xtal.exe for use on the corresponding windows system.
 
 ### _**WARNING THE BELOW INFORMATION DOES NOT WORK BUT IS KEPT FOR REFERENCE PURPOSES**_
-
+(from this revision on, it does work for at least one machine ...)
 ### On Windows
 
 The compilation procedure is similar to Linux, but you have to first
@@ -76,10 +76,10 @@ not the GNU `make`.
 Compile and install the `openblas` library which includes `lapack`:
 
 ```
-git clone "https://github.com/Alexpux/MSYS2-packages"
-cd MSYS2-packages/mingw-w64-openblas
-makepkg -sLf
-pacman -U mingw-w64-openblas-*.pkg.tar.xz
+git clone "https://github.com/Alexpux/MINGW-packages"
+cd MINGW-packages/mingw-w64-openblas
+makepkg-mingw -sLf
+pacman -U *.pkg.tar.xz 
 ```
 
 The above will take a long time.
