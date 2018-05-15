@@ -22,7 +22,7 @@ If you want to compile tonto with Microsoft-MPI you need to download the install
 
 `x86_64-w64-mingw32-dlltool -d msmpi.def -l libmsmpi.a -D msmpi.dll` creates libmsmpi.a
 
-If you want to take this to your compialtion of tonto you need the following command:
+If you want to take this to your compilation of tonto you need the following command:
 
 `cmake -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw_w64.cmake -DCMAKE_BUILD_TYPE=RELEASE-STATIC -Dmsmpi-linux-home=/path/on/the/cross/compilation/machine/where/Include_and_Lib/are .. && make`
 
