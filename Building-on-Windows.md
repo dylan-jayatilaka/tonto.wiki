@@ -19,6 +19,7 @@ You should obtain tonto.exe, hart.exe and xtal.exe for use on the corresponding 
 If you want to compile tonto with Microsoft-MPI you need to download the installers from Microsoft (msmpisdk.msi and MsMPISetup.exe, version 8.1 tested) and install it on the windows machine you want to run it on. Then the folder C:\Program Files (x86)\Microsoft SDKs\MPI (Or wherever you installed it) will be needed on the linux machine you use for cross compilation. It should conatin at least a folder called Include and Lib. In the Include folder mv mpi.f90 to mpi.F90 and run x86_64-w64-mingw32-gfortran on it to obtain the mpi.mod file. In the Lib Folder navigate to x64 and find msmpi.dll and msmpi.lib. You will need to run themingw-dlltool on these:
 
 `gendef msmpi.dll` - generates msmpi.def
+
 `x86_64-w64-mingw32-dlltool -d msmpi.def -l libmsmpi.a -D msmpi.dll` creates libmsmpi.a
 
 If you want to take this to your compialtion of tonto you need the following command:
