@@ -10,9 +10,12 @@ After that create a build directory and go there:
 
 `mkdir build && cd build`
 
-Use cmake to create the makefiles (replace w64 with w32 if you want to compile 32 bit system executables) and compile the executable:
+Use cmake to create the makefiles (replace w64 with w32 if you want to compile 32 bit system executables) and compile the executable. Unless you have an already cross-compiled version of BLAS/LAPACK then you will need to compile these too:
 
-`cmake -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw_w64.cmake -DCMAKE_BUILD_TYPE=RELEASE-STATIC .. && make -j`
+```
+cmake .. -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw_w64.cmake -DCMAKE_BUILD_TYPE=RELEASE-STATIC -DCOMPILE_LAPACK=ON 
+make -j
+```
 
 You should obtain tonto.exe, hart.exe and xtal.exe for use on the corresponding windows system.
 
