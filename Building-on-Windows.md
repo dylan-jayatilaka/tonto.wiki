@@ -19,7 +19,9 @@ make -j
 
 You should obtain tonto.exe, hart.exe and xtal.exe for use on the corresponding windows system.
 
-If you want to compile tonto with Microsoft-MPI you need to download the installers from Microsoft (msmpisdk.msi and MsMPISetup.exe, version 8.1 adn 9.0.1 tested) and install it on the windows machine you want to run it on. Then the folder C:\Program Files (x86)\Microsoft SDKs\MPI (Or wherever you installed it) will be needed on the linux machine you use for cross compilation. It should conatin at least a folder called Include and Lib. In the Include folder mv mpi.f90 to mpi.F90 and run x86_64-w64-mingw32-gfortran on it to obtain the mpi.mod file. In the Lib Folder navigate to x64 and find msmpi.dll and msmpi.lib. You will need to run themingw-dlltool on these:
+### PARALLEL VERSION
+
+If you want to compile tonto with Microsoft-MPI you need to download the installers from Microsoft (msmpisdk.msi and MsMPISetup.exe, version 8.1 adn 9.0.1 tested) and install it on the windows machine you want to run it on. Then the folder C:\Program Files (x86)\Microsoft SDKs\MPI (Or wherever you installed it) will be needed on the linux machine you use for cross compilation. It should conatin at least a folder called Include and Lib. In the Include folder mv mpi.f90 to mpi.F90 and run x86_64-w64-mingw32-gfortran on it to obtain the mpi.mod file. In the Lib Folder navigate to x64 and copy msmpi.dll from System32 of your windows machine next to msmpi.lib. You will need to run the mingw-dlltool on these:
 
 `gendef msmpi.dll` - generates msmpi.def
 
@@ -27,7 +29,7 @@ If you want to compile tonto with Microsoft-MPI you need to download the install
 
 If you want to take this to your compilation of tonto you need the following command:
 
-`cmake -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw_w64.cmake -DCMAKE_BUILD_TYPE=RELEASE-STATIC -Dmsmpi-linux-home=/path/on/the/cross/compilation/machine/where/Include_and_Lib/are -DMPI=ON _DCOMPILE_LAPACK=ON.. && make`
+`cmake -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw_w64.cmake -DCMAKE_BUILD_TYPE=RELEASE-STATIC -Dmsmpi-linux-home=/path/on/the/cross/compilation/machine/where/Include_and_Lib/are -DMPI=ON -DCOMPILE_LAPACK=ON.. && make`
 
 This will compile tonto.exe and hart.exe. Even if there is an error for sbftool.exe, the other executables are fine. These executables can be tanken to windows machines and run by calling from a powershell or cmd.exe:
 
