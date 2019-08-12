@@ -5,7 +5,7 @@ the de-facto package managers like [brew](http://brew.sh).
 
 Once this is installed install the following:
 ```
-brew install gcc cmake numdiff
+brew install gcc cmake
 ```
 Currently `gfortran` is included in the homebrew `gcc` install.
 
