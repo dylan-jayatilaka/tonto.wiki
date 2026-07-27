@@ -1,4 +1,4 @@
-macOS needs the same toolchain as Linux, installed with [Homebrew](https://brew.sh)
+MacOS needs the same toolchain as Linux, installed with [Homebrew](https://brew.sh)
 instead of `apt`. Once the tools below are installed, the **clone, build and test
 steps are identical to Linux — follow the [main README](https://github.com/dylan-jayatilaka/tonto#readme).**
 
