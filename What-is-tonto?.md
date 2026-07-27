@@ -1,7 +1,3 @@
-Welcome to the tonto wiki!
-
-## Foo
-
 Tonto is a quantum chemistry and crystallography package, with a focus on X-ray and electron structure refinement,
 especially Hirshfeld atom refinement, X-ray structure factor calculations, and X-ray wavefunction refinement.
 
