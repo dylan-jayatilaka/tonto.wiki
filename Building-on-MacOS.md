@@ -4,7 +4,7 @@ steps are identical to Linux — follow the [main README](https://github.com/dyl
 
 ## Prerequisites
 
-First install Apple's command-line tools (`git`, `make`, a C compiler):
+First install Apple's command-line tools (`git`, `make`, a C compiler) via:
 ```
 xcode-select --install
 ```
