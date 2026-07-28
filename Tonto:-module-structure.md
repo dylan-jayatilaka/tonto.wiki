@@ -1,4 +1,4 @@
-The image below does not include utilities modules such as TEXTFILE, or TABLES.
+The image (far below!) does not include utilities modules such as TEXTFILE, or TABLES.
 
 Also ARRAYS, NUM<BERS, MAPS and GAUSSIAN basis functions and SHELLS are aggregated.
 
