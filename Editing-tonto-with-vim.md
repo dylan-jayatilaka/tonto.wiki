@@ -1,7 +1,7 @@
 Your text editor is a personal choice. If you use `vim`
 you might want to install
 
-* `exuberant-tags`
+* `universal ctags (u-tags)`
 * `cscope`
 * `gnuplot`
 
