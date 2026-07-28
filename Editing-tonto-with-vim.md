@@ -6,28 +6,31 @@ you might want to install
 * `gnuplot`
 
 With these and `vim` you can syntax highlight, jump to
-tags under your cursor (e.g. routines, types, or macros) and
-have Tonto-library-specific code completion.
+tags under your cursor (e.g. routines, types, or macros)
+
+You can also have Tonto library specific code completion.
 
 
 ## Jumping around in code with `vim`
 
-Tonto is a vast library. 
+Tonto is a big library, with many deeply nested modules.
 
-To browse it effectively use the `vim` editor. That is because syntax
-highlighting has been set up for `vim` well as completion of routine
-names in the library. Besides, `vim` is a great editor. :-)
+Even though Tonto is well structured and commented, 
+to browse it effectively I use the `vim` editor: syntax
+highlighting has been set up, as well as completion of routine
+names in the library. 
 
 To get started with `vim` copy or link the supplied `.vimrc` and
 `.vim` directories in the Tonto root directory to your home directory,
-as shown below. Backup or merge your own files if needed.
+as shown below. Backup or merge with your own files if needed.
 
 ```
-   ln -s .vim ~
-   ln -s .vimrc ~
+   cp .vimrc ~
+   cp -r .vim ~
+   cp -r .ctags.d ~
 ```
 
-Then start up `vim` on one of the files in `foofiles/` from the Tonto
+Then start up `vim` on one of the .foo files in `foofiles/` from the Tonto
 root directory, say
 
 ```
