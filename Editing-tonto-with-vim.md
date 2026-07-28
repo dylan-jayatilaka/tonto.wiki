@@ -34,7 +34,7 @@ Then start up `vim` on one of the .foo files in `foofiles/` from the Tonto
 root directory, say
 
 ```
-   vim foofiles/buffer.foo
+   vim buffer.foo
 ```
 
 Here are some key points:
@@ -47,7 +47,7 @@ Here are some key points:
   the routine name run the script
 
 ```
-   scripts/cscope_setup
+   ../scripts/cscope_setup
 ```
 
   Then, while editing a file `foofiles/<some-file>.foo` with `vim`
