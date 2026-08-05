@@ -1,3 +1,7 @@
+> **This page has moved.** Its content now lives in the [Tonto repository](https://github.com/dylan-jayatilaka/tonto) under `docs/`, versioned with the code. This copy is no longer maintained — see the [wiki home](Home) for where everything went.
+
+---
+
 ## Example input
 
 Look in the directories in the `tests/`` folder for examples.

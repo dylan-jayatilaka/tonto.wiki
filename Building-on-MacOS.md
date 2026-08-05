@@ -1,3 +1,7 @@
+> **This page has moved.** Its content now lives in the [Tonto repository](https://github.com/dylan-jayatilaka/tonto) under `docs/`, versioned with the code. This copy is no longer maintained — see the [wiki home](Home) for where everything went.
+
+---
+
 MacOS needs the same toolchain as Linux, installed with [Homebrew](https://brew.sh)
 instead of `apt`. Once the tools below are installed, the **clone, build and test
 steps are identical to Linux — follow the [main README](https://github.com/dylan-jayatilaka/tonto#readme).**

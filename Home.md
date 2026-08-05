@@ -1,1 +1,18 @@
-Welcome to the tonto wiki!
+# This wiki has moved into the repository
+
+**All of this content now lives in [the Tonto repository itself](https://github.com/dylan-jayatilaka/tonto), under `docs/`.**
+It is versioned with the code it describes, which a wiki cannot be — that is why
+it moved. These pages are kept only so old links do not die, and are no longer
+maintained.
+
+| You were looking for | It is now at |
+|---|---|
+| Building on Linux | [`README.md` quickstart](https://github.com/dylan-jayatilaka/tonto#quickstart) and [`docs/BUILD.md`](https://github.com/dylan-jayatilaka/tonto/blob/release/docs/BUILD.md) |
+| Building on macOS | [`docs/BUILD.md` §4](https://github.com/dylan-jayatilaka/tonto/blob/release/docs/BUILD.md) |
+| Building on Windows | [`docs/BUILD.md` §5](https://github.com/dylan-jayatilaka/tonto/blob/release/docs/BUILD.md) and [`docs/BUILD_WSL.md`](https://github.com/dylan-jayatilaka/tonto/blob/release/docs/BUILD_WSL.md) |
+| How to run tonto | [`docs/RUNNING.md`](https://github.com/dylan-jayatilaka/tonto/blob/release/docs/RUNNING.md) |
+| Source and executable layout, module structure | [`docs/LAYOUT.md`](https://github.com/dylan-jayatilaka/tonto/blob/release/docs/LAYOUT.md) |
+| Editing tonto with vim | [`docs/EDITING_VIM.md`](https://github.com/dylan-jayatilaka/tonto/blob/release/docs/EDITING_VIM.md) |
+| What is Tonto? | [`README.md`](https://github.com/dylan-jayatilaka/tonto#readme) |
+
+Start at the [README](https://github.com/dylan-jayatilaka/tonto#readme) — it indexes every document.

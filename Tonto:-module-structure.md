@@ -1,3 +1,7 @@
+> **This page has moved.** Its content now lives in the [Tonto repository](https://github.com/dylan-jayatilaka/tonto) under `docs/`, versioned with the code. This copy is no longer maintained — see the [wiki home](Home) for where everything went.
+
+---
+
 The image (far below!) does not include utilities modules such as TEXTFILE, or TABLES.
 
 Also ARRAYS, NUM<BERS, MAPS and GAUSSIAN basis functions and SHELLS are aggregated.

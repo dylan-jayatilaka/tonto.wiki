@@ -1,3 +1,7 @@
+> **This page has moved.** Its content now lives in the [Tonto repository](https://github.com/dylan-jayatilaka/tonto) under `docs/`, versioned with the code. This copy is no longer maintained — see the [wiki home](Home) for where everything went.
+
+---
+
 The recommended, best-tested way to build Tonto on Windows is **WSL2** (Windows
 Subsystem for Linux): you get a real Ubuntu environment and then follow the Linux
 instructions unchanged. Native Windows builds (MinGW/MSYS2, cross-compilation) are
