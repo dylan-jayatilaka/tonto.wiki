@@ -2,8 +2,9 @@
 
 **All of this content now lives in [the Tonto repository itself](https://github.com/dylan-jayatilaka/tonto), under `docs/`.**
 It is versioned with the code it describes, which a wiki cannot be — that is why
-it moved. These pages are kept only so old links do not die, and are no longer
-maintained.
+it moved. **The old pages have been deleted**; this page remains as a signpost.
+Their content is not lost — it is in the repository, and in this wiki's own git
+history.
 
 | You were looking for | It is now at |
 |---|---|
@@ -16,3 +17,8 @@ maintained.
 | What is Tonto? | [`README.md`](https://github.com/dylan-jayatilaka/tonto#readme) |
 
 Start at the [README](https://github.com/dylan-jayatilaka/tonto#readme) — it indexes every document.
+
+---
+
+The only page still here is the **IUCr Calgary 2026 workshop**, kept because it
+points at a lab folder that has no home in the repository.
